@@ -3,3 +3,16 @@ title: "Scotia Bank Finance"
 description: "Financial solutions and services by Scotia Bank."
 author: "Scotia Bank"
 theme: "applanding"
+
+applanding:
+  source: https://github.com/TheDish26/scotia-static-cecil
+  buttons:
+    - text: "Get Started"
+      url: "#get-started"
+      image: /images/start-icon.svg
+    - text: "Learn More"
+      url: "#learn-more"
+      image: /images/info-icon.svg
+    - text: "Contact Us"
+      url: "#contact-us"
+      image: /images/contact-icon.svg
