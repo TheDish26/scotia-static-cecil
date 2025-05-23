@@ -1,0 +1,265 @@
+[Fri May 23 11:23:50 2025] PHP 8.4.7 Development Server (http://localhost:8000) started
+[Fri May 23 11:23:51 2025] [::1]:59151 Accepted
+[Fri May 23 11:23:51 2025] [::1]:59151 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:23:51 2025] [::1]:59151 Closing
+[Fri May 23 11:23:54 2025] [::1]:59152 Accepted
+[Fri May 23 11:23:54 2025] [::1]:59152 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:23:54 2025] [::1]:59152 Closing
+[Fri May 23 11:23:56 2025] [::1]:59153 Accepted
+[Fri May 23 11:23:56 2025] [::1]:59153 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:23:56 2025] [::1]:59153 Closing
+[Fri May 23 11:23:58 2025] [::1]:59154 Accepted
+[Fri May 23 11:23:58 2025] [::1]:59154 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:23:58 2025] [::1]:59154 Closing
+[Fri May 23 11:24:01 2025] [::1]:59155 Accepted
+[Fri May 23 11:24:01 2025] [::1]:59155 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:01 2025] [::1]:59155 Closing
+[Fri May 23 11:24:04 2025] [::1]:59156 Accepted
+[Fri May 23 11:24:04 2025] [::1]:59156 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:04 2025] [::1]:59156 Closing
+[Fri May 23 11:24:06 2025] [::1]:59157 Accepted
+[Fri May 23 11:24:06 2025] [::1]:59157 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:06 2025] [::1]:59157 Closing
+[Fri May 23 11:24:08 2025] [::1]:59158 Accepted
+[Fri May 23 11:24:08 2025] [::1]:59158 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:08 2025] [::1]:59158 Closing
+[Fri May 23 11:24:11 2025] [::1]:59159 Accepted
+[Fri May 23 11:24:11 2025] [::1]:59159 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:11 2025] [::1]:59159 Closing
+[Fri May 23 11:24:13 2025] [::1]:59160 Accepted
+[Fri May 23 11:24:13 2025] [::1]:59160 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:13 2025] [::1]:59160 Closing
+[Fri May 23 11:24:16 2025] [::1]:59161 Accepted
+[Fri May 23 11:24:16 2025] [::1]:59161 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:16 2025] [::1]:59161 Closing
+[Fri May 23 11:24:18 2025] [::1]:59162 Accepted
+[Fri May 23 11:24:18 2025] [::1]:59162 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:18 2025] [::1]:59162 Closing
+[Fri May 23 11:24:20 2025] [::1]:59163 Accepted
+[Fri May 23 11:24:20 2025] [::1]:59163 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:20 2025] [::1]:59163 Closing
+[Fri May 23 11:24:23 2025] [::1]:59164 Accepted
+[Fri May 23 11:24:23 2025] [::1]:59164 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:23 2025] [::1]:59164 Closing
+[Fri May 23 11:24:25 2025] [::1]:59165 Accepted
+[Fri May 23 11:24:25 2025] [::1]:59165 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:25 2025] [::1]:59165 Closing
+[Fri May 23 11:24:28 2025] [::1]:59166 Accepted
+[Fri May 23 11:24:28 2025] [::1]:59166 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:28 2025] [::1]:59166 Closing
+[Fri May 23 11:24:30 2025] [::1]:59167 Accepted
+[Fri May 23 11:24:30 2025] [::1]:59167 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:30 2025] [::1]:59167 Closing
+[Fri May 23 11:24:33 2025] [::1]:59168 Accepted
+[Fri May 23 11:24:33 2025] [::1]:59168 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:33 2025] [::1]:59168 Closing
+[Fri May 23 11:24:35 2025] [::1]:59169 Accepted
+[Fri May 23 11:24:35 2025] [::1]:59169 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:35 2025] [::1]:59169 Closing
+[Fri May 23 11:24:38 2025] [::1]:59171 Accepted
+[Fri May 23 11:24:38 2025] [::1]:59171 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:38 2025] [::1]:59171 Closing
+[Fri May 23 11:24:40 2025] [::1]:59172 Accepted
+[Fri May 23 11:24:40 2025] [::1]:59172 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:40 2025] [::1]:59172 Closing
+[Fri May 23 11:24:43 2025] [::1]:59173 Accepted
+[Fri May 23 11:24:43 2025] [::1]:59173 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:43 2025] [::1]:59173 Closing
+[Fri May 23 11:24:45 2025] [::1]:59174 Accepted
+[Fri May 23 11:24:45 2025] [::1]:59174 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:45 2025] [::1]:59174 Closing
+[Fri May 23 11:24:48 2025] [::1]:59176 Accepted
+[Fri May 23 11:24:48 2025] [::1]:59176 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:48 2025] [::1]:59176 Closing
+[Fri May 23 11:24:50 2025] [::1]:59177 Accepted
+[Fri May 23 11:24:50 2025] [::1]:59177 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:50 2025] [::1]:59177 Closing
+[Fri May 23 11:24:53 2025] [::1]:59178 Accepted
+[Fri May 23 11:24:53 2025] [::1]:59178 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:53 2025] [::1]:59178 Closing
+[Fri May 23 11:24:55 2025] [::1]:59179 Accepted
+[Fri May 23 11:24:55 2025] [::1]:59179 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:55 2025] [::1]:59179 Closing
+[Fri May 23 11:24:58 2025] [::1]:59180 Accepted
+[Fri May 23 11:24:58 2025] [::1]:59180 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:24:58 2025] [::1]:59180 Closing
+[Fri May 23 11:25:00 2025] [::1]:59181 Accepted
+[Fri May 23 11:25:00 2025] [::1]:59181 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:00 2025] [::1]:59181 Closing
+[Fri May 23 11:25:03 2025] [::1]:59182 Accepted
+[Fri May 23 11:25:03 2025] [::1]:59182 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:03 2025] [::1]:59182 Closing
+[Fri May 23 11:25:05 2025] [::1]:59183 Accepted
+[Fri May 23 11:25:05 2025] [::1]:59183 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:05 2025] [::1]:59183 Closing
+[Fri May 23 11:25:08 2025] [::1]:59184 Accepted
+[Fri May 23 11:25:08 2025] [::1]:59184 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:08 2025] [::1]:59184 Closing
+[Fri May 23 11:25:11 2025] [::1]:59185 Accepted
+[Fri May 23 11:25:11 2025] [::1]:59185 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:11 2025] [::1]:59185 Closing
+[Fri May 23 11:25:13 2025] [::1]:59187 Accepted
+[Fri May 23 11:25:13 2025] [::1]:59187 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:13 2025] [::1]:59187 Closing
+[Fri May 23 11:25:16 2025] [::1]:59188 Accepted
+[Fri May 23 11:25:16 2025] [::1]:59188 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:16 2025] [::1]:59188 Closing
+[Fri May 23 11:25:18 2025] [::1]:59189 Accepted
+[Fri May 23 11:25:18 2025] [::1]:59189 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:18 2025] [::1]:59189 Closing
+[Fri May 23 11:25:21 2025] [::1]:59190 Accepted
+[Fri May 23 11:25:21 2025] [::1]:59190 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:21 2025] [::1]:59190 Closing
+[Fri May 23 11:25:23 2025] [::1]:59191 Accepted
+[Fri May 23 11:25:23 2025] [::1]:59191 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:23 2025] [::1]:59191 Closing
+[Fri May 23 11:25:26 2025] [::1]:59192 Accepted
+[Fri May 23 11:25:26 2025] [::1]:59192 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:26 2025] [::1]:59192 Closing
+[Fri May 23 11:25:28 2025] [::1]:59193 Accepted
+[Fri May 23 11:25:28 2025] [::1]:59193 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:28 2025] [::1]:59193 Closing
+[Fri May 23 11:25:31 2025] [::1]:59194 Accepted
+[Fri May 23 11:25:31 2025] [::1]:59194 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:31 2025] [::1]:59194 Closing
+[Fri May 23 11:25:33 2025] [::1]:59196 Accepted
+[Fri May 23 11:25:33 2025] [::1]:59196 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:33 2025] [::1]:59196 Closing
+[Fri May 23 11:25:36 2025] [::1]:59197 Accepted
+[Fri May 23 11:25:36 2025] [::1]:59197 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:36 2025] [::1]:59197 Closing
+[Fri May 23 11:25:39 2025] [::1]:59198 Accepted
+[Fri May 23 11:25:39 2025] [::1]:59198 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:39 2025] [::1]:59198 Closing
+[Fri May 23 11:25:41 2025] [::1]:59199 Accepted
+[Fri May 23 11:25:41 2025] [::1]:59199 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:41 2025] [::1]:59199 Closing
+[Fri May 23 11:25:44 2025] [::1]:59200 Accepted
+[Fri May 23 11:25:44 2025] [::1]:59200 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:44 2025] [::1]:59200 Closing
+[Fri May 23 11:25:46 2025] [::1]:59201 Accepted
+[Fri May 23 11:25:46 2025] [::1]:59201 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:46 2025] [::1]:59201 Closing
+[Fri May 23 11:25:49 2025] [::1]:59202 Accepted
+[Fri May 23 11:25:49 2025] [::1]:59202 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:49 2025] [::1]:59202 Closing
+[Fri May 23 11:25:51 2025] [::1]:59205 Accepted
+[Fri May 23 11:25:51 2025] [::1]:59205 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:51 2025] [::1]:59205 Closing
+[Fri May 23 11:25:54 2025] [::1]:59207 Accepted
+[Fri May 23 11:25:54 2025] [::1]:59207 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:54 2025] [::1]:59207 Closing
+[Fri May 23 11:25:56 2025] [::1]:59208 Accepted
+[Fri May 23 11:25:56 2025] [::1]:59208 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:56 2025] [::1]:59208 Closing
+[Fri May 23 11:25:59 2025] [::1]:59209 Accepted
+[Fri May 23 11:25:59 2025] [::1]:59209 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:25:59 2025] [::1]:59209 Closing
+[Fri May 23 11:26:01 2025] [::1]:59210 Accepted
+[Fri May 23 11:26:01 2025] [::1]:59210 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:01 2025] [::1]:59210 Closing
+[Fri May 23 11:26:03 2025] [::1]:59211 Accepted
+[Fri May 23 11:26:03 2025] [::1]:59211 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:03 2025] [::1]:59211 Closing
+[Fri May 23 11:26:06 2025] [::1]:59216 Accepted
+[Fri May 23 11:26:06 2025] [::1]:59216 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:06 2025] [::1]:59216 Closing
+[Fri May 23 11:26:08 2025] [::1]:59217 Accepted
+[Fri May 23 11:26:08 2025] [::1]:59217 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:08 2025] [::1]:59217 Closing
+[Fri May 23 11:26:11 2025] [::1]:59218 Accepted
+[Fri May 23 11:26:11 2025] [::1]:59218 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:11 2025] [::1]:59218 Closing
+[Fri May 23 11:26:13 2025] [::1]:59219 Accepted
+[Fri May 23 11:26:13 2025] [::1]:59219 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:13 2025] [::1]:59219 Closing
+[Fri May 23 11:26:15 2025] [::1]:59221 Accepted
+[Fri May 23 11:26:15 2025] [::1]:59221 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:15 2025] [::1]:59221 Closing
+[Fri May 23 11:26:18 2025] [::1]:59222 Accepted
+[Fri May 23 11:26:18 2025] [::1]:59222 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:18 2025] [::1]:59222 Closing
+[Fri May 23 11:26:20 2025] [::1]:59223 Accepted
+[Fri May 23 11:26:20 2025] [::1]:59223 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:20 2025] [::1]:59223 Closing
+[Fri May 23 11:26:23 2025] [::1]:59226 Accepted
+[Fri May 23 11:26:23 2025] [::1]:59226 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:23 2025] [::1]:59226 Closing
+[Fri May 23 11:26:26 2025] [::1]:59380 Accepted
+[Fri May 23 11:26:26 2025] [::1]:59380 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:26 2025] [::1]:59380 Closing
+[Fri May 23 11:26:28 2025] [::1]:59381 Accepted
+[Fri May 23 11:26:28 2025] [::1]:59381 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:28 2025] [::1]:59381 Closing
+[Fri May 23 11:26:31 2025] [::1]:59382 Accepted
+[Fri May 23 11:26:31 2025] [::1]:59382 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:31 2025] [::1]:59382 Closing
+[Fri May 23 11:26:33 2025] [::1]:59383 Accepted
+[Fri May 23 11:26:33 2025] [::1]:59383 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:33 2025] [::1]:59383 Closing
+[Fri May 23 11:26:36 2025] [::1]:59391 Accepted
+[Fri May 23 11:26:36 2025] [::1]:59391 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:36 2025] [::1]:59391 Closing
+[Fri May 23 11:26:38 2025] [::1]:59392 Accepted
+[Fri May 23 11:26:38 2025] [::1]:59392 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:38 2025] [::1]:59392 Closing
+[Fri May 23 11:26:41 2025] [::1]:59393 Accepted
+[Fri May 23 11:26:41 2025] [::1]:59393 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:41 2025] [::1]:59393 Closing
+[Fri May 23 11:26:43 2025] [::1]:59394 Accepted
+[Fri May 23 11:26:43 2025] [::1]:59394 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:43 2025] [::1]:59394 Closing
+[Fri May 23 11:26:45 2025] [::1]:59395 Accepted
+[Fri May 23 11:26:45 2025] [::1]:59395 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:45 2025] [::1]:59395 Closing
+[Fri May 23 11:26:48 2025] [::1]:59397 Accepted
+[Fri May 23 11:26:48 2025] [::1]:59397 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:48 2025] [::1]:59397 Closing
+[Fri May 23 11:26:50 2025] [::1]:59398 Accepted
+[Fri May 23 11:26:50 2025] [::1]:59398 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:50 2025] [::1]:59398 Closing
+[Fri May 23 11:26:53 2025] [::1]:59399 Accepted
+[Fri May 23 11:26:53 2025] [::1]:59399 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:53 2025] [::1]:59399 Closing
+[Fri May 23 11:26:55 2025] [::1]:59400 Accepted
+[Fri May 23 11:26:55 2025] [::1]:59400 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:55 2025] [::1]:59400 Closing
+[Fri May 23 11:26:58 2025] [::1]:59401 Accepted
+[Fri May 23 11:26:58 2025] [::1]:59401 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:26:58 2025] [::1]:59401 Closing
+[Fri May 23 11:27:00 2025] [::1]:59402 Accepted
+[Fri May 23 11:27:00 2025] [::1]:59402 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:27:00 2025] [::1]:59402 Closing
+[Fri May 23 11:27:03 2025] [::1]:59403 Accepted
+[Fri May 23 11:27:03 2025] [::1]:59403 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:27:03 2025] [::1]:59403 Closing
+[Fri May 23 11:27:06 2025] [::1]:59404 Accepted
+[Fri May 23 11:27:06 2025] [::1]:59404 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:27:06 2025] [::1]:59404 Closing
+[Fri May 23 11:27:09 2025] [::1]:59408 Accepted
+[Fri May 23 11:27:09 2025] [::1]:59408 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:27:09 2025] [::1]:59408 Closing
+[Fri May 23 11:27:12 2025] [::1]:59411 Accepted
+[Fri May 23 11:27:12 2025] [::1]:59411 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:27:12 2025] [::1]:59411 Closing
+[Fri May 23 11:27:14 2025] [::1]:59412 Accepted
+[Fri May 23 11:27:14 2025] [::1]:59412 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:27:14 2025] [::1]:59412 Closing
+[Fri May 23 11:27:17 2025] [::1]:59413 Accepted
+[Fri May 23 11:27:17 2025] [::1]:59413 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:27:17 2025] [::1]:59413 Closing
+[Fri May 23 11:27:19 2025] [::1]:59414 Accepted
+[Fri May 23 11:27:19 2025] [::1]:59414 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:27:19 2025] [::1]:59414 Closing
+[Fri May 23 11:27:22 2025] [::1]:59415 Accepted
+[Fri May 23 11:27:22 2025] [::1]:59415 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:27:22 2025] [::1]:59415 Closing
+[Fri May 23 11:27:24 2025] [::1]:59416 Accepted
+[Fri May 23 11:27:24 2025] [::1]:59416 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:27:24 2025] [::1]:59416 Closing
+[Fri May 23 11:27:27 2025] [::1]:59417 Accepted
+[Fri May 23 11:27:27 2025] [::1]:59417 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:27:27 2025] [::1]:59417 Closing
+[Fri May 23 11:27:30 2025] [::1]:59419 Accepted
+[Fri May 23 11:27:30 2025] [::1]:59419 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 11:27:30 2025] [::1]:59419 Closing
