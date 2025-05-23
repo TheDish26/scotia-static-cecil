@@ -485,3 +485,342 @@
 [Fri May 23 11:30:38 2025] [::1]:61680 Accepted
 [Fri May 23 11:30:38 2025] [::1]:61680 Closed without sending a request; it was probably just an unused speculative preconnection
 [Fri May 23 11:30:38 2025] [::1]:61680 Closing
+[Fri May 23 14:22:53 2025] PHP 8.4.7 Development Server (http://localhost:8000) started
+[Fri May 23 14:22:54 2025] [::1]:62408 Accepted
+[Fri May 23 14:22:54 2025] [::1]:62408 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:22:54 2025] [::1]:62408 Closing
+[Fri May 23 14:22:56 2025] [::1]:62410 Accepted
+[Fri May 23 14:22:56 2025] [::1]:62410 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:22:56 2025] [::1]:62410 Closing
+[Fri May 23 14:22:59 2025] [::1]:62411 Accepted
+[Fri May 23 14:22:59 2025] [::1]:62411 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:22:59 2025] [::1]:62411 Closing
+[Fri May 23 14:23:01 2025] [::1]:62412 Accepted
+[Fri May 23 14:23:01 2025] [::1]:62412 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:01 2025] [::1]:62412 Closing
+[Fri May 23 14:23:03 2025] [::1]:62414 Accepted
+[Fri May 23 14:23:03 2025] [::1]:62414 Closing
+[Fri May 23 14:23:03 2025] [::1]:62415 Accepted
+[Fri May 23 14:23:03 2025] [::1]:62415 Closing
+[Fri May 23 14:23:03 2025] [::1]:62416 Accepted
+[Fri May 23 14:23:03 2025] [::1]:62417 Accepted
+[Fri May 23 14:23:03 2025] [::1]:62416 Closing
+[Fri May 23 14:23:03 2025] [::1]:62417 Closing
+[Fri May 23 14:23:04 2025] [::1]:62418 Accepted
+[Fri May 23 14:23:04 2025] [::1]:62418 Closing
+[Fri May 23 14:23:04 2025] [::1]:62419 Accepted
+[Fri May 23 14:23:04 2025] [::1]:62419 Closing
+[Fri May 23 14:23:04 2025] [::1]:62420 Accepted
+[Fri May 23 14:23:04 2025] [::1]:62420 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:04 2025] [::1]:62420 Closing
+[Fri May 23 14:23:04 2025] [::1]:62421 Accepted
+[Fri May 23 14:23:04 2025] [::1]:62421 Closing
+[Fri May 23 14:23:04 2025] [::1]:62422 Accepted
+[Fri May 23 14:23:04 2025] [::1]:62422 Closing
+[Fri May 23 14:23:04 2025] [::1]:62423 Accepted
+[Fri May 23 14:23:04 2025] [::1]:62424 Accepted
+[Fri May 23 14:23:04 2025] [::1]:62423 Closing
+[Fri May 23 14:23:04 2025] [::1]:62424 Closing
+[Fri May 23 14:23:04 2025] [::1]:62427 Accepted
+[Fri May 23 14:23:04 2025] [::1]:62427 Closing
+[Fri May 23 14:23:04 2025] [::1]:62428 Accepted
+[Fri May 23 14:23:04 2025] [::1]:62428 Closing
+[Fri May 23 14:23:05 2025] [::1]:62430 Accepted
+[Fri May 23 14:23:05 2025] PHP Fatal error:  Uncaught TypeError: urldecode(): Argument #1 ($string) must be of type string, null given in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php:27
+Stack trace:
+#0 C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php(27): urldecode(NULL)
+#1 {main}
+  thrown in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php on line 27
+[Fri May 23 14:23:05 2025] [::1]:62430 Closing
+[Fri May 23 14:23:05 2025] [::1]:62431 Accepted
+[Fri May 23 14:23:05 2025] PHP Fatal error:  Uncaught TypeError: urldecode(): Argument #1 ($string) must be of type string, null given in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php:27
+Stack trace:
+#0 C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php(27): urldecode(NULL)
+#1 {main}
+  thrown in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php on line 27
+[Fri May 23 14:23:05 2025] [::1]:62431 Closing
+[Fri May 23 14:23:05 2025] [::1]:62432 Accepted
+[Fri May 23 14:23:05 2025] [::1]:62432 Closing
+[Fri May 23 14:23:05 2025] [::1]:62433 Accepted
+[Fri May 23 14:23:05 2025] [::1]:62433 Closing
+[Fri May 23 14:23:05 2025] [::1]:62434 Accepted
+[Fri May 23 14:23:05 2025] [::1]:62434 Closing
+[Fri May 23 14:23:05 2025] [::1]:62435 Accepted
+[Fri May 23 14:23:05 2025] [::1]:62435 Closing
+[Fri May 23 14:23:05 2025] [::1]:62436 Accepted
+[Fri May 23 14:23:06 2025] [::1]:62436 Closing
+[Fri May 23 14:23:06 2025] [::1]:62437 Accepted
+[Fri May 23 14:23:06 2025] [::1]:62437 Closing
+[Fri May 23 14:23:06 2025] [::1]:62438 Accepted
+[Fri May 23 14:23:06 2025] [::1]:62438 Closing
+[Fri May 23 14:23:06 2025] [::1]:62439 Accepted
+[Fri May 23 14:23:06 2025] [::1]:62439 Closing
+[Fri May 23 14:23:07 2025] [::1]:62440 Accepted
+[Fri May 23 14:23:07 2025] [::1]:62440 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:07 2025] [::1]:62440 Closing
+[Fri May 23 14:23:08 2025] [::1]:62441 Accepted
+[Fri May 23 14:23:08 2025] [::1]:62441 Closing
+[Fri May 23 14:23:09 2025] [::1]:62445 Accepted
+[Fri May 23 14:23:09 2025] [::1]:62445 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:09 2025] [::1]:62445 Closing
+[Fri May 23 14:23:11 2025] [::1]:62446 Accepted
+[Fri May 23 14:23:11 2025] [::1]:62446 Closing
+[Fri May 23 14:23:12 2025] [::1]:62447 Accepted
+[Fri May 23 14:23:12 2025] [::1]:62447 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:12 2025] [::1]:62447 Closing
+[Fri May 23 14:23:14 2025] [::1]:62449 Accepted
+[Fri May 23 14:23:14 2025] [::1]:62449 Closing
+[Fri May 23 14:23:15 2025] [::1]:62450 Accepted
+[Fri May 23 14:23:15 2025] [::1]:62450 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:15 2025] [::1]:62450 Closing
+[Fri May 23 14:23:17 2025] [::1]:62453 Accepted
+[Fri May 23 14:23:17 2025] [::1]:62453 Closing
+[Fri May 23 14:23:17 2025] [::1]:62454 Accepted
+[Fri May 23 14:23:17 2025] [::1]:62454 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:17 2025] [::1]:62454 Closing
+[Fri May 23 14:23:20 2025] [::1]:62458 Accepted
+[Fri May 23 14:23:20 2025] [::1]:62458 Closing
+[Fri May 23 14:23:20 2025] [::1]:62459 Accepted
+[Fri May 23 14:23:20 2025] [::1]:62459 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:20 2025] [::1]:62459 Closing
+[Fri May 23 14:23:22 2025] [::1]:62465 Accepted
+[Fri May 23 14:23:22 2025] [::1]:62465 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:22 2025] [::1]:62465 Closing
+[Fri May 23 14:23:25 2025] [::1]:62468 Accepted
+[Fri May 23 14:23:25 2025] [::1]:62468 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:25 2025] [::1]:62468 Closing
+[Fri May 23 14:23:27 2025] [::1]:62469 Accepted
+[Fri May 23 14:23:27 2025] [::1]:62469 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:27 2025] [::1]:62469 Closing
+[Fri May 23 14:23:30 2025] [::1]:62471 Accepted
+[Fri May 23 14:23:30 2025] [::1]:62471 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:30 2025] [::1]:62471 Closing
+[Fri May 23 14:23:32 2025] [::1]:62472 Accepted
+[Fri May 23 14:23:32 2025] [::1]:62472 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:32 2025] [::1]:62472 Closing
+[Fri May 23 14:23:35 2025] [::1]:62473 Accepted
+[Fri May 23 14:23:35 2025] [::1]:62473 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:35 2025] [::1]:62473 Closing
+[Fri May 23 14:23:38 2025] [::1]:62474 Accepted
+[Fri May 23 14:23:38 2025] [::1]:62474 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:38 2025] [::1]:62474 Closing
+[Fri May 23 14:23:40 2025] [::1]:62475 Accepted
+[Fri May 23 14:23:40 2025] [::1]:62475 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:40 2025] [::1]:62475 Closing
+[Fri May 23 14:23:43 2025] [::1]:62476 Accepted
+[Fri May 23 14:23:43 2025] [::1]:62476 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:43 2025] [::1]:62476 Closing
+[Fri May 23 14:23:45 2025] [::1]:62478 Accepted
+[Fri May 23 14:23:45 2025] [::1]:62478 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:45 2025] [::1]:62478 Closing
+[Fri May 23 14:23:48 2025] [::1]:62479 Accepted
+[Fri May 23 14:23:48 2025] [::1]:62479 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:48 2025] [::1]:62479 Closing
+[Fri May 23 14:23:48 2025] [::1]:62480 Accepted
+[Fri May 23 14:23:48 2025] [::1]:62480 Closing
+[Fri May 23 14:23:48 2025] [::1]:62481 Accepted
+[Fri May 23 14:23:48 2025] [::1]:62481 Closing
+[Fri May 23 14:23:48 2025] [::1]:62482 Accepted
+[Fri May 23 14:23:48 2025] [::1]:62482 Closing
+[Fri May 23 14:23:48 2025] [::1]:62483 Accepted
+[Fri May 23 14:23:48 2025] [::1]:62483 Closing
+[Fri May 23 14:23:49 2025] [::1]:62484 Accepted
+[Fri May 23 14:23:49 2025] [::1]:62484 Closing
+[Fri May 23 14:23:49 2025] [::1]:62485 Accepted
+[Fri May 23 14:23:49 2025] [::1]:62485 Closing
+[Fri May 23 14:23:50 2025] [::1]:62486 Accepted
+[Fri May 23 14:23:50 2025] PHP Fatal error:  Uncaught TypeError: urldecode(): Argument #1 ($string) must be of type string, null given in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php:27
+Stack trace:
+#0 C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php(27): urldecode(NULL)
+#1 {main}
+  thrown in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php on line 27
+[Fri May 23 14:23:50 2025] [::1]:62486 Closing
+[Fri May 23 14:23:50 2025] [::1]:62487 Accepted
+[Fri May 23 14:23:50 2025] PHP Fatal error:  Uncaught TypeError: urldecode(): Argument #1 ($string) must be of type string, null given in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php:27
+Stack trace:
+#0 C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php(27): urldecode(NULL)
+#1 {main}
+  thrown in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php on line 27
+[Fri May 23 14:23:50 2025] [::1]:62487 Closing
+[Fri May 23 14:23:50 2025] [::1]:62488 Accepted
+[Fri May 23 14:23:50 2025] [::1]:62488 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:50 2025] [::1]:62488 Closing
+[Fri May 23 14:23:51 2025] [::1]:62489 Accepted
+[Fri May 23 14:23:51 2025] [::1]:62489 Closing
+[Fri May 23 14:23:51 2025] [::1]:62490 Accepted
+[Fri May 23 14:23:51 2025] [::1]:62490 Closing
+[Fri May 23 14:23:51 2025] [::1]:62491 Accepted
+[Fri May 23 14:23:51 2025] [::1]:62491 Closing
+[Fri May 23 14:23:51 2025] [::1]:62492 Accepted
+[Fri May 23 14:23:51 2025] [::1]:62492 Closing
+[Fri May 23 14:23:51 2025] [::1]:62493 Accepted
+[Fri May 23 14:23:51 2025] [::1]:62493 Closing
+[Fri May 23 14:23:51 2025] [::1]:62494 Accepted
+[Fri May 23 14:23:51 2025] [::1]:62494 Closing
+[Fri May 23 14:23:51 2025] [::1]:62495 Accepted
+[Fri May 23 14:23:51 2025] PHP Fatal error:  Uncaught TypeError: urldecode(): Argument #1 ($string) must be of type string, null given in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php:27
+Stack trace:
+#0 C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php(27): urldecode(NULL)
+#1 {main}
+  thrown in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php on line 27
+[Fri May 23 14:23:51 2025] [::1]:62495 Closing
+[Fri May 23 14:23:51 2025] [::1]:62496 Accepted
+[Fri May 23 14:23:51 2025] PHP Fatal error:  Uncaught TypeError: urldecode(): Argument #1 ($string) must be of type string, null given in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php:27
+Stack trace:
+#0 C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php(27): urldecode(NULL)
+#1 {main}
+  thrown in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php on line 27
+[Fri May 23 14:23:51 2025] [::1]:62496 Closing
+[Fri May 23 14:23:52 2025] [::1]:62497 Accepted
+[Fri May 23 14:23:52 2025] [::1]:62497 Closing
+[Fri May 23 14:23:52 2025] [::1]:62498 Accepted
+[Fri May 23 14:23:52 2025] [::1]:62498 Closing
+[Fri May 23 14:23:52 2025] [::1]:62499 Accepted
+[Fri May 23 14:23:52 2025] [::1]:62500 Accepted
+[Fri May 23 14:23:52 2025] [::1]:62499 Closing
+[Fri May 23 14:23:52 2025] [::1]:62500 Closing
+[Fri May 23 14:23:52 2025] [::1]:62501 Accepted
+[Fri May 23 14:23:52 2025] [::1]:62501 Closing
+[Fri May 23 14:23:52 2025] [::1]:62502 Accepted
+[Fri May 23 14:23:52 2025] [::1]:62502 Closing
+[Fri May 23 14:23:53 2025] [::1]:62503 Accepted
+[Fri May 23 14:23:53 2025] PHP Fatal error:  Uncaught TypeError: urldecode(): Argument #1 ($string) must be of type string, null given in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php:27
+Stack trace:
+#0 C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php(27): urldecode(NULL)
+#1 {main}
+  thrown in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php on line 27
+[Fri May 23 14:23:53 2025] [::1]:62503 Closing
+[Fri May 23 14:23:53 2025] [::1]:62504 Accepted
+[Fri May 23 14:23:53 2025] PHP Fatal error:  Uncaught TypeError: urldecode(): Argument #1 ($string) must be of type string, null given in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php:27
+Stack trace:
+#0 C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php(27): urldecode(NULL)
+#1 {main}
+  thrown in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php on line 27
+[Fri May 23 14:23:53 2025] [::1]:62504 Closing
+[Fri May 23 14:23:53 2025] [::1]:62505 Accepted
+[Fri May 23 14:23:53 2025] [::1]:62505 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:53 2025] [::1]:62505 Closing
+[Fri May 23 14:23:55 2025] [::1]:62506 Accepted
+[Fri May 23 14:23:55 2025] [::1]:62506 Closing
+[Fri May 23 14:23:55 2025] [::1]:62507 Accepted
+[Fri May 23 14:23:55 2025] [::1]:62507 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:55 2025] [::1]:62507 Closing
+[Fri May 23 14:23:57 2025] [::1]:62509 Accepted
+[Fri May 23 14:23:57 2025] PHP Fatal error:  Uncaught TypeError: urldecode(): Argument #1 ($string) must be of type string, null given in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php:27
+Stack trace:
+#0 C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php(27): urldecode(NULL)
+#1 {main}
+  thrown in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php on line 27
+[Fri May 23 14:23:57 2025] [::1]:62509 Closing
+[Fri May 23 14:23:57 2025] [::1]:62510 Accepted
+[Fri May 23 14:23:57 2025] PHP Fatal error:  Uncaught TypeError: urldecode(): Argument #1 ($string) must be of type string, null given in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php:27
+Stack trace:
+#0 C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php(27): urldecode(NULL)
+#1 {main}
+  thrown in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php on line 27
+[Fri May 23 14:23:57 2025] [::1]:62510 Closing
+[Fri May 23 14:23:58 2025] [::1]:62513 Accepted
+[Fri May 23 14:23:58 2025] [::1]:62513 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:23:58 2025] [::1]:62513 Closing
+[Fri May 23 14:23:58 2025] [::1]:62514 Accepted
+[Fri May 23 14:23:58 2025] [::1]:62514 Closing
+[Fri May 23 14:24:01 2025] [::1]:62515 Accepted
+[Fri May 23 14:24:01 2025] [::1]:62515 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:01 2025] [::1]:62515 Closing
+[Fri May 23 14:24:01 2025] [::1]:62516 Accepted
+[Fri May 23 14:24:01 2025] PHP Fatal error:  Uncaught TypeError: urldecode(): Argument #1 ($string) must be of type string, null given in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php:27
+Stack trace:
+#0 C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php(27): urldecode(NULL)
+#1 {main}
+  thrown in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php on line 27
+[Fri May 23 14:24:01 2025] [::1]:62516 Closing
+[Fri May 23 14:24:01 2025] [::1]:62517 Accepted
+[Fri May 23 14:24:01 2025] [::1]:62517 Closing
+[Fri May 23 14:24:01 2025] [::1]:62518 Accepted
+[Fri May 23 14:24:01 2025] PHP Fatal error:  Uncaught TypeError: urldecode(): Argument #1 ($string) must be of type string, null given in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php:27
+Stack trace:
+#0 C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php(27): urldecode(NULL)
+#1 {main}
+  thrown in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php on line 27
+[Fri May 23 14:24:01 2025] [::1]:62518 Closing
+[Fri May 23 14:24:03 2025] [::1]:62519 Accepted
+[Fri May 23 14:24:03 2025] [::1]:62519 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:03 2025] [::1]:62519 Closing
+[Fri May 23 14:24:04 2025] [::1]:62520 Accepted
+[Fri May 23 14:24:04 2025] [::1]:62520 Closing
+[Fri May 23 14:24:06 2025] [::1]:62521 Accepted
+[Fri May 23 14:24:06 2025] [::1]:62521 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:06 2025] [::1]:62521 Closing
+[Fri May 23 14:24:06 2025] [::1]:62522 Accepted
+[Fri May 23 14:24:06 2025] PHP Fatal error:  Uncaught TypeError: urldecode(): Argument #1 ($string) must be of type string, null given in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php:27
+Stack trace:
+#0 C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php(27): urldecode(NULL)
+#1 {main}
+  thrown in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php on line 27
+[Fri May 23 14:24:06 2025] [::1]:62522 Closing
+[Fri May 23 14:24:06 2025] [::1]:62523 Accepted
+[Fri May 23 14:24:06 2025] PHP Fatal error:  Uncaught TypeError: urldecode(): Argument #1 ($string) must be of type string, null given in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php:27
+Stack trace:
+#0 C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php(27): urldecode(NULL)
+#1 {main}
+  thrown in C:\Users\jourd\Desktop\Git-Hub-Projects\scotia-static-cecil\.cecil\router.php on line 27
+[Fri May 23 14:24:06 2025] [::1]:62523 Closing
+[Fri May 23 14:24:07 2025] [::1]:62524 Accepted
+[Fri May 23 14:24:07 2025] [::1]:62524 Closing
+[Fri May 23 14:24:08 2025] [::1]:62525 Accepted
+[Fri May 23 14:24:08 2025] [::1]:62525 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:08 2025] [::1]:62525 Closing
+[Fri May 23 14:24:10 2025] [::1]:62527 Accepted
+[Fri May 23 14:24:10 2025] [::1]:62527 Closing
+[Fri May 23 14:24:11 2025] [::1]:62528 Accepted
+[Fri May 23 14:24:11 2025] [::1]:62528 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:11 2025] [::1]:62528 Closing
+[Fri May 23 14:24:13 2025] [::1]:62529 Accepted
+[Fri May 23 14:24:13 2025] [::1]:62529 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:13 2025] [::1]:62529 Closing
+[Fri May 23 14:24:13 2025] [::1]:62530 Accepted
+[Fri May 23 14:24:13 2025] [::1]:62530 Closing
+[Fri May 23 14:24:16 2025] [::1]:62531 Accepted
+[Fri May 23 14:24:16 2025] [::1]:62531 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:16 2025] [::1]:62531 Closing
+[Fri May 23 14:24:16 2025] [::1]:62532 Accepted
+[Fri May 23 14:24:16 2025] [::1]:62532 Closing
+[Fri May 23 14:24:18 2025] [::1]:62534 Accepted
+[Fri May 23 14:24:18 2025] [::1]:62534 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:18 2025] [::1]:62534 Closing
+[Fri May 23 14:24:21 2025] [::1]:62537 Accepted
+[Fri May 23 14:24:21 2025] [::1]:62537 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:21 2025] [::1]:62537 Closing
+[Fri May 23 14:24:24 2025] [::1]:62540 Accepted
+[Fri May 23 14:24:24 2025] [::1]:62540 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:24 2025] [::1]:62540 Closing
+[Fri May 23 14:24:26 2025] [::1]:62544 Accepted
+[Fri May 23 14:24:26 2025] [::1]:62544 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:26 2025] [::1]:62544 Closing
+[Fri May 23 14:24:29 2025] [::1]:62545 Accepted
+[Fri May 23 14:24:29 2025] [::1]:62545 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:29 2025] [::1]:62545 Closing
+[Fri May 23 14:24:31 2025] [::1]:62546 Accepted
+[Fri May 23 14:24:31 2025] [::1]:62546 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:31 2025] [::1]:62546 Closing
+[Fri May 23 14:24:34 2025] [::1]:62547 Accepted
+[Fri May 23 14:24:34 2025] [::1]:62547 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:34 2025] [::1]:62547 Closing
+[Fri May 23 14:24:37 2025] [::1]:62548 Accepted
+[Fri May 23 14:24:37 2025] [::1]:62548 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:37 2025] [::1]:62548 Closing
+[Fri May 23 14:24:40 2025] [::1]:62551 Accepted
+[Fri May 23 14:24:40 2025] [::1]:62551 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:40 2025] [::1]:62551 Closing
+[Fri May 23 14:24:43 2025] [::1]:62552 Accepted
+[Fri May 23 14:24:43 2025] [::1]:62552 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:43 2025] [::1]:62552 Closing
+[Fri May 23 14:24:45 2025] [::1]:62553 Accepted
+[Fri May 23 14:24:45 2025] [::1]:62553 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:45 2025] [::1]:62553 Closing
+[Fri May 23 14:24:47 2025] [::1]:62554 Accepted
+[Fri May 23 14:24:47 2025] [::1]:62554 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:47 2025] [::1]:62554 Closing
+[Fri May 23 14:24:50 2025] [::1]:62555 Accepted
+[Fri May 23 14:24:50 2025] [::1]:62555 Closed without sending a request; it was probably just an unused speculative preconnection
+[Fri May 23 14:24:50 2025] [::1]:62555 Closing

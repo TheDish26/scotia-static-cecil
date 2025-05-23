@@ -1,0 +1,41 @@
+site:
+  title: "Scotia Static Site"
+  baseline: "Secure. Simple. Scotia."
+
+  applanding:
+    buttons:
+      - name: "GitHub"
+        text: "View on GitHub"
+        url: "https://github.com/TheDish26"
+        image: "images/github.svg"
+
+      - name: "Docs"
+        text: "Read the Docs"
+        url: "https://example.com/docs"
+        image: "images/docs.svg"
+
+      - name: "Google Play"
+        text: "Get it on Google Play"
+        url: "https://play.google.com"
+        image: "assets/images/google-play.png"
+
+      - name: "App Store"
+        text: "Download on the App Store"
+        url: "https://apple.com/app-store"
+        image: "assets/images/app-store.png"
+
+    source: "https://github.com/TheDish26/scotia-static-cecil"
+    documentation: "https://example.com/docs"
+    demo: "https://example.com/demo"
+
+    screenshot:
+      desktop:
+        light: "images/screenshot-desktop-light.png"
+        dark: "images/screenshot-desktop-dark.png"
+      mobile:
+        light: "images/screenshot-mobile-light.png"
+        dark: "images/screenshot-mobile-dark.png"
+
+
+
+

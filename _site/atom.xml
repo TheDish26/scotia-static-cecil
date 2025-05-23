@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="/xsl/atom.xsl" media="all"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>http://localhost:8000/</id>
+  <title>Scotia Bank Finance</title>
+  <subtitle><![CDATA[Financial solutions and services by Scotia Bank.]]></subtitle>
+  <link href="http://localhost:8000/atom.xml" rel="self" type="application/atom+xml" />
+  <link href="http://localhost:8000/" rel="alternate" type="text/html" />
+  <updated>2025-05-23T21:22:49+00:00</updated>
+  <author>
+    <name>Scotia Bank Finance</name>
+    <uri>http://localhost:8000</uri>
+  </author>
+</feed>
