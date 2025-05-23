@@ -1,0 +1,5 @@
+baseurl: "http://localhost:8000"
+title: "Scotia Bank Finance"
+description: "Financial solutions and services by Scotia Bank."
+author: "Scotia Bank"
+theme: "applanding"

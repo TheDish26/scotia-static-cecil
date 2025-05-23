@@ -3,11 +3,15 @@
   "description": "Static site for Scotia Bank built with Cecil",
   "type": "project",
   "require": {
-    "cecil/cecil": "^8.45"
+    "cecil/cecil": "^8.45",
+    "cecil/theme-applanding": "^1.9"
   },
   "config": {
     "platform": {
       "php": "8.4.7"
+    },
+    "allow-plugins": {
+      "cecil/theme-installer": true
     }
   }
 }
